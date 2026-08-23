@@ -1,0 +1,14 @@
+{
+  "name": "sarvagya-portfolio",
+  "version": "1.0.0",
+  "description": "Premium personal portfolio website for Sarvagya Soham",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.10.0",
+    "express": "^5.1.0"
+  }
+}
